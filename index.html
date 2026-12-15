@@ -84,7 +84,7 @@ function setup(){
 
 function update(){
   roundEl.textContent='รอบที่ '+drawn.length+' / '+TOTAL+' · เหลือ '+remaining.length+' เลข';
-  histEl.innerHTML=drawn.map((n,i)=>'<div class="chip'+(i+1===_lock.r?' lock':'')+'"><span>รอบ '+(i+1)+'</span><b>'+n+'</b></div>').join('');
+  histEl.innerHTML=drawn.map((n,i)=>'<div class="chip"><span>รอบ '+(i+1)+'</span><b>'+n+'</b></div>').join('');
   if(drawn.length>=TOTAL){spinBtn.disabled=true;spinBtn.textContent='ครบ 40 รอบแล้ว';}
   else spinBtn.textContent='หมุน (รอบที่ '+(drawn.length+1)+')';
 }
